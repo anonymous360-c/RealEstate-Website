@@ -27,10 +27,7 @@
 
   <br/>
 
-  [![Stars](https://img.shields.io/github/stars/AAYUSH412/Real-Estate-Website?style=social)](https://github.com/AAYUSH412/Real-Estate-Website)
-  [![Forks](https://img.shields.io/github/forks/AAYUSH412/Real-Estate-Website?style=social)](https://github.com/AAYUSH412/Real-Estate-Website/fork)
-  [![License](https://img.shields.io/github/license/AAYUSH412/Real-Estate-Website?color=green)](LICENSE)
-  [![Last Commit](https://img.shields.io/github/last-commit/AAYUSH412/Real-Estate-Website?color=orange)](https://github.com/AAYUSH412/Real-Estate-Website/commits)
+
 
 </div>
 
@@ -197,7 +194,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/affanal/Real-Estate-Website.git
+git clone https://github.com/anonymous360-c/RealEstate-Website.git
 cd Real-Estate-Website
 ```
 
